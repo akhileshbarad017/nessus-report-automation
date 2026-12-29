@@ -1,4 +1,4 @@
-# 🛡️ Nessus PDF Report → Excel Automation
+# Nessus PDF to Excel Converter (Python)
 
 > *"Manual reporting is the enemy of efficiency. Automate the noise. Focus on the hunt."*
 
@@ -98,8 +98,17 @@ Excel Report (openpyxl + pandas)
 **Akhilesh Barad**
 Penetration Tester | VAPT Analyst | Bug Bounty Hunter
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/akhilesh-barad-39091a3a1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/akhilesh-barad)
 
 ---
 
 ## ⭐ If this saved your time — give it a star!
+
+## Related projects
+
+| Project | What it does |
+| --- | --- |
+| [nessus-html-report-automation](https://github.com/akhileshbarad017/nessus-html-report-automation) | Nessus HTML to Excel converter |
+| [network-vapt-checklist](https://github.com/akhileshbarad017/network-vapt-checklist) | Network penetration testing checklist |
+| [api-vapt-checklist](https://github.com/akhileshbarad017/api-vapt-checklist) | API penetration testing checklist |
+| [nmap-evasion-techniques](https://github.com/akhileshbarad017/nmap-evasion-techniques) | Nmap evasion techniques and cheat sheet |
